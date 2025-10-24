@@ -1,0 +1,36 @@
+*{
+    margin: 0;
+    padding: 0;
+}
+
+#pragraph{
+    color: tomato;
+    background-color: aqua;
+    font-variant: small-caps;
+    font-style: oblique;
+    font-size: 15px;
+    line-height: 25px;
+    text-shadow: 5px 5px  5px black;
+    text-align: left;
+    display: flex;
+    width: 500px;
+    height: 200px;
+    margin: 20px auto;}
+.box-m{
+    background-color: green;
+    padding: 20px;
+    /* border-width: 2px; */
+    /* border-color: brown; */
+    /* border-style: solid; */
+    border: 5px rebeccapurple dashed;
+    margin: 30px;
+}
+.img-box{
+    text-align: center;
+}
+
+.classroom{
+    width: 500px;
+    height: 400px;
+    object-fit: cover;
+}
